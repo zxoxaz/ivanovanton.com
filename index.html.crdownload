@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Персональный сайт — ivanovanton.com</title>
+  <link rel="icon" href="data:,">
+  <style>
+    body {
+      margin: 0;
+      color: #17283b;
+      background: #f8f7f3;
+    }
+    main {
+      box-sizing: border-box;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: grid;
+      place-content: center;
+      padding: 1.5rem 5vw;
+    }
+    h1 {
+      margin: 0;
+      font: 400 clamp(1.7rem, 8.8vw, 6rem)/1.16 Georgia, 'Times New Roman', serif;
+      letter-spacing: -.035em;
+    }
+    small {
+      display: block;
+      margin-top: 1.15em;
+      border-top: 1px solid #aeb3b7;
+      padding-top: 1.25em;
+      font: 500 clamp(.75rem, 1.45vw, 1rem)/1.5 'Helvetica Neue', Arial, sans-serif;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f4f1e9; background: #111b27; }
+      small { border-color: #687581; }
+    }
+  </style>
+</head>
+<body>
+  <main><h1>ivanovanton.com<small>Персональный сайт</small></h1></main>
+</body>
+</html>
